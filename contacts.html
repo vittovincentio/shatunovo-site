@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Администрация села Шатуново</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header__inner">
+        <div class="logo">
+            <h1>Территориальный отдел<br><span>села Шатуново</span></h1>
+            <p>Администрация Залесовского муниципального округа</p>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню">☰</button>
+        <nav class="nav" id="nav">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О сельсовете</a>
+            <a href="news.html">Новости</a>
+            <a href="services.html">Услуги</a>
+            <a href="contacts.html" class="active">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="section section--gray">
+        <div class="container">
+            <h2>Контакты и обратная связь</h2>
+            <div class="contacts-grid">
+                <div class="contacts-info">
+                    <p><strong>Адрес:</strong> Залесовский муниципальный округ, село Шатуново, ул. Центральная, 1</p>
+                    <p><strong>Телефон:</strong> +7 (XXX) XXX-XX-XX</p>
+                    <p><strong>Email:</strong> shatunovo@example.ru</p>
+                </div>
+                <form class="form" id="feedbackForm" action="https://formsubmit.co/cerepanovvadim19@gmail.com" method="POST">
+    <!-- Скрытые настройки FormSubmit -->
+    <input type="hidden" name="_subject" value="Новое обращение с сайта Шатуново">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+
+    <input type="text" name="name" id="name" placeholder="Ваше имя" required>
+    <input type="email" name="email" id="email" placeholder="Ваш Email" required>
+    <textarea name="message" id="message" rows="4" placeholder="Ваше обращение" required></textarea>
+    <button type="submit" class="btn">Отправить</button>
+    <p class="form__status" id="formStatus"></p>
+</form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2025 Территориальный отдел села Шатуново. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
